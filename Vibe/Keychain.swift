@@ -6,7 +6,7 @@ import Security
 
 enum Keychain {
     private static let service = Bundle.main.bundleIdentifier ?? "com.example.app"
-    private static let account = "api_key"
+    private static let account = "groq_api_key"
 
     static func saveAPIKey(_ key: String) throws {
         let data = Data(key.utf8)
@@ -67,3 +67,4 @@ enum Keychain {
         }
     }
 }
+
