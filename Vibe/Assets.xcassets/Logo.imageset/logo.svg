@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024px" height="1024px" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="512" cy="512" r="460" fill="white" stroke="#E5E7EB" stroke-width="10"/>
+  <path d="M300,400 Q250,300 350,250 Q450,200 500,300 L500,500 Q450,600 350,550 Q250,500 300,400 Z" fill="url(#gradient1)"/>
+  <path d="M724,400 Q774,300 674,250 Q574,200 524,300 L524,500 Q574,600 674,550 Q774,500 724,400 Z" fill="url(#gradient2)"/>
+  <path d="M512,600 Q650,600 700,700 Q750,800 512,800 Q274,800 324,700 Q374,600 512,600 Z" fill="url(#gradient1)"/>
+</svg>
